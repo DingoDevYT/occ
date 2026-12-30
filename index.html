@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="robots" content="noindex" />
+		<title>OCC - Original Character Creator</title>
+		<meta
+			name="description"
+			content="Make original characters in 3D: body, face, hair, clothes, colours and personality. Save them, share them as codes, export a rigged model."
+		/>
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700&family=Barlow+Condensed:ital,wght@0,700;1,800;1,900&family=Bangers&family=Permanent+Marker&family=Rubik+Mono+One&display=swap"
+		/>
+		<link rel="stylesheet" href="app/style.css" />
+		<script type="importmap">
+			{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+		</script>
+		<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js" crossorigin>
+		<link rel="modulepreload" href="app/app.js">
+		<link rel="modulepreload" href="z/hero.js">
+		<link rel="modulepreload" href="z/avatar.js">
+		<link rel="modulepreload" href="z/motion.js">
+		<link rel="modulepreload" href="z/shade.js">
+		<link rel="modulepreload" href="z/life.js">
+		<link rel="modulepreload" href="z/warm.js">
+		<link rel="modulepreload" href="z/memo.js">
+		<link rel="modulepreload" href="app/species.js">
+		<link rel="modulepreload" href="z/muzzle.js">
+		<link rel="modulepreload" href="app/parts.js">
+		<link rel="modulepreload" href="app/catalog.js">
+		<link rel="modulepreload" href="app/config.js">
+		<link rel="modulepreload" href="z/canvas.js">
+		<link rel="modulepreload" href="z/makeup.js">
+		<link rel="modulepreload" href="app/readyfaces.js">
+		<link rel="modulepreload" href="app/panel.js">
+		<link rel="modulepreload" href="app/screens.js">
+		<link rel="modulepreload" href="app/place.js">
+		<link rel="modulepreload" href="app/strips.js">
+		<link rel="modulepreload" href="app/solids.js">
+		<link rel="modulepreload" href="app/panelpage.js">
+		<link rel="modulepreload" href="app/workpose.js">
+		<link rel="modulepreload" href="z/emotes.js">
+		<link rel="modulepreload" href="z/hairstyles.js">
+		<link rel="modulepreload" href="z/placed.js">
+		<link rel="modulepreload" href="app/camera.js">
+		<link rel="modulepreload" href="app/pictures.js">
+		<link rel="modulepreload" href="app/drawn.js">
+		<link rel="modulepreload" href="app/icons.js">
+		<link rel="modulepreload" href="app/looks.js">
+		<link rel="modulepreload" href="app/find.js">
+		<link rel="modulepreload" href="app/designer.js">
+		<link rel="modulepreload" href="app/store.js">
+		<link rel="modulepreload" href="app/twin.js">
+		<link rel="modulepreload" href="app/show.js">
+		<link rel="modulepreload" href="z/sides.js">
+		<link rel="modulepreload" href="z/legpat.js">
+		<link rel="modulepreload" href="z/ink.js">
+		<link rel="modulepreload" href="z/magic.js">
+		<link rel="modulepreload" href="z/hair.js">
+		<link rel="modulepreload" href="z/keys.js">
+		<link rel="modulepreload" href="z/hull.js">
+		<link rel="modulepreload" href="z/heads.js">
+		<link rel="modulepreload" href="z/plain.js">
+		<link rel="modulepreload" href="z/mouths.js">
+		<link rel="modulepreload" href="z/fit.js">
+		<link rel="modulepreload" href="z/eyes.js">
+		<link rel="modulepreload" href="z/expressions.js">
+		<link rel="modulepreload" href="z/detail.js">
+		<link rel="modulepreload" href="z/limbs.js">
+		<link rel="modulepreload" href="z/features.js">
+		<link rel="modulepreload" href="z/face.js">
+		<link rel="modulepreload" href="z/holes.js">
+		<link rel="modulepreload" href="z/sway.js">
+		<link rel="modulepreload" href="z/flow.js">
+		<link rel="modulepreload" href="z/shape.js">
+		<link rel="modulepreload" href="z/cloth.js">
+		<link rel="modulepreload" href="z/touch.js">
+		<link rel="modulepreload" href="z/moves.js">
+		<link rel="modulepreload" href="z/footwork.js">
+		<link rel="modulepreload" href="z/headparts.js">
+		<link rel="modulepreload" href="z/critter.js">
+		<link rel="modulepreload" href="z/fur.js">
+		<link rel="modulepreload" href="z/order.js">
+		<link rel="modulepreload" href="z/gear.js">
+		<link rel="modulepreload" href="z/wear.js">
+		<link rel="modulepreload" href="z/mech.js">
+		<link rel="modulepreload" href="z/trim.js">
+		<link rel="modulepreload" href="z/footwear2.js">
+		<link rel="modulepreload" href="z/trinkets.js">
+		<link rel="modulepreload" href="z/outfits2.js">
+		<link rel="modulepreload" href="z/covers.js">
+		<link rel="modulepreload" href="z/panels.js">
+		<link rel="modulepreload" href="z/ruffle.js">
+		<link rel="modulepreload" href="z/creature.js">
+		<link rel="modulepreload" href="z/strands.js">
+		<link rel="modulepreload" href="z/shapes.js">
+		<link rel="modulepreload" href="z/live.js">
+		<link rel="modulepreload" href="z/creature2.js">
+		<link rel="modulepreload" href="z/owntail.js">
+		<link rel="modulepreload" href="z/ownhorn.js">
+		<link rel="modulepreload" href="z/ownear.js">
+		<link rel="modulepreload" href="app/prints.js">
+		<link rel="modulepreload" href="z/ownhat.js">
+		<link rel="modulepreload" href="app/colour.js">
+		<link rel="modulepreload" href="z/headwear2.js">
+		<link rel="modulepreload" href="z/strips.js">
+		<link rel="modulepreload" href="z/solids.js">
+		<link rel="modulepreload" href="app/shapepage.js">
+		<link rel="modulepreload" href="app/covered.js">
+		<link rel="modulepreload" href="app/facepages.js">
+		<link rel="modulepreload" href="app/skinpages.js">
+		<link rel="modulepreload" href="app/haircuts.js">
+		<link rel="modulepreload" href="app/magictab.js">
+		<link rel="modulepreload" href="app/strandpage.js">
+		<link rel="modulepreload" href="app/shapeface.js">
+		<link rel="modulepreload" href="app/room.js">
+		<link rel="modulepreload" href="z/openup.js">
+		<link rel="modulepreload" href="app/lens.js">
+		<link rel="modulepreload" href="app/hints.js">
+		<link rel="modulepreload" href="z/hairset.js">
+		<link rel="modulepreload" href="z/placeitems.js">
+		<link rel="modulepreload" href="z/stickers.js">
+		<link rel="modulepreload" href="js/geo.js">
+		<link rel="modulepreload" href="z/eyeset.js">
+		<link rel="modulepreload" href="z/browset.js">
+		<link rel="modulepreload" href="z/actions.js">
+		<link rel="modulepreload" href="z/hood.js">
+		<link rel="modulepreload" href="z/rest.js">
+		<link rel="modulepreload" href="z/neck.js">
+		<link rel="modulepreload" href="z/neckwear.js">
+		<link rel="modulepreload" href="z/furtrim.js">
+		<link rel="modulepreload" href="z/wave.js">
+		<link rel="modulepreload" href="app/tailpage.js">
+		<link rel="modulepreload" href="app/hornpage.js">
+		<link rel="preload" as="fetch" href="assets/models.json" crossorigin>
+		<link rel="preload" as="fetch" href="assets/clips.json" crossorigin>
+		<script>{let b='base';try{if(JSON.parse(localStorage.getItem('oc-workshop-draft-3'))?.cfg?.body==='basem')b='basem'}catch{}const l=document.createElement('link');l.rel='preload';l.as='fetch';l.crossOrigin='anonymous';l.fetchPriority='low';l.href='assets/'+b+'.b64.json';document.head.append(l)}</script>
+	</head>
+	<body>
+		<main id="app">
+			<section id="stage" aria-label="Your character">
+				<canvas id="view"></canvas>
+				<div id="boot">
+					<h1>OCC</h1>
+					<p class="sub">Original Character Creator</p>
+					<p id="bootmsg" role="status">Loading models</p>
+					<progress id="bootbar" max="1" value="0"></progress>
+					<button id="again" class="hot" hidden>Reload</button>
+				</div>
+				<header>
+					<input id="name" maxlength="24" autocomplete="off" spellcheck="false" aria-label="Character name" />
+					<div class="tools">
+						<button id="undo" class="ic" aria-label="Undo"></button>
+						<button id="redo" class="ic" aria-label="Redo"></button>
+						<button id="menu" class="hot">Crew</button>
+					</div>
+				</header>
+				<div id="left" class="side">
+					<button id="new" aria-label="New character or blank slate"><span>New</span></button>
+					<button id="random" aria-label="Random" aria-haspopup="true"><span>Random</span></button>
+					<button id="seek" aria-label="Find anything"><span>Find</span></button>
+					<button id="go" aria-label="Walk around"><span>Walk</span></button>
+				</div>
+				<div id="right" class="side">
+					<button id="tl" aria-label="Turn left"><span>Turn</span></button>
+					<button id="kind"><span>Petit</span></button>
+					<button id="tr" aria-label="Turn right"><span>Turn</span></button>
+					<button id="veil" aria-label="Hide this part for a moment"><span>Hide</span></button>
+					<button id="past" aria-label="See how it looked before"><span>Before</span></button>
+				</div>
+				<button id="grow" aria-label="Show more options" aria-pressed="false"><i></i></button>
+				<div id="pop" role="group" aria-label="Random" hidden></div>
+				<div id="handles" hidden>
+					<button id="hroot" aria-label="Move this lock"></button>
+					<button id="htip" aria-label="Shape this lock"></button>
+				</div>
+				<p id="toast" role="status"></p>
+				<div id="hud" hidden>
+					<button id="leave" class="hot">Back to editing</button>
+					<div id="stick" aria-hidden="true"><i></i></div>
+					<div id="btns">
+						<button id="emote">Emote</button>
+						<button id="hit">Kick</button>
+						<button id="hop">Jump</button>
+					</div>
+				</div>
+			</section>
+			<section id="panel" aria-label="Options">
+				<nav id="tabs" role="tablist" aria-label="Parts"></nav>
+				<div id="slots" role="group" aria-label="Part"></div>
+				<div id="body"></div>
+				<div id="dock" hidden></div>
+			</section>
+			<section id="sheet" hidden></section>
+			<section id="studio" aria-label="Design studio" hidden></section>
+		</main>
+		<dialog id="crew" aria-labelledby="crewt">
+			<div class="dh">
+				<h2 id="crewt">Your crew</h2>
+				<button id="crewx" class="ic" aria-label="Close"></button>
+			</div>
+			<div class="db">
+				<section class="now">
+					<canvas id="nowpic" width="300" height="360"></canvas>
+					<div>
+						<h3 id="nowname"></h3>
+						<p id="savenote"></p>
+						<div class="row">
+							<button id="save" class="hot">Save</button>
+							<button id="savenew">Save as new</button>
+						</div>
+					</div>
+				</section>
+				<h3>Saved</h3>
+				<div id="mine" class="cards"></div>
+				<h3>Share and export</h3>
+				<div class="row">
+					<button id="copy">Copy code</button>
+					<button id="getpic">Picture</button>
+					<button id="getglb">3D model for games</button>
+				</div>
+				<textarea id="codeout" readonly rows="3" aria-label="Character code" hidden></textarea>
+				<p id="exnote" class="note">A code holds the whole character. Friends paste it below to load it.</p>
+				<div class="paste">
+					<input id="codein" placeholder="Paste a friend's code" autocomplete="off" aria-label="Paste a code" />
+					<button id="load">Load</button>
+				</div>
+				<p class="note">
+					Body and hair models: VRoid Project sample avatars, CC0. Animations: Quaternius and Mesh2Motion, CC0. Icons: Phosphor, MIT.
+				</p>
+			</div>
+		</dialog>
+		<dialog id="ask" aria-labelledby="askt">
+			<h2 id="askt"></h2>
+			<p id="askp"></p>
+			<div class="row">
+				<button id="askno">Cancel</button>
+				<button id="askyes" class="hot"></button>
+			</div>
+		</dialog>
+		<script>
+			addEventListener('error',e=>{if(!document.documentElement.classList.contains('ready')){const g=i=>document.getElementById(i);g('bootmsg').textContent='The page is being updated. Try again in a moment.';g('bootbar').hidden=true;const b=g('again');b.hidden=false;b.onclick=()=>location.reload()}},true)
+		</script>
+		<script type="module" src="app/app.js"></script>
+	</body>
+</html>
